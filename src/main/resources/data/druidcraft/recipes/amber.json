@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "druidcraft:amber_block"
+    }
+  ],
+  "result": {
+    "item": "druidcraft:amber",
+    "count": 9
+  }
+}
