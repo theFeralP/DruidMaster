@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "druidcraft:block/blue_berry_basket",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "druidcraft:block/blue_berry_basket",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "druidcraft:block/blue_berry_basket",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "druidcraft:block/blue_berry_basket",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "druidcraft:block/blue_berry_basket"
+    },
+    "facing=west": {
+      "model": "druidcraft:block/blue_berry_basket",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

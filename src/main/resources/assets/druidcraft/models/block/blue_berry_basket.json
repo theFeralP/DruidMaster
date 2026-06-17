@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "druidcraft:block/blue_berry_basket_bottom",
+    "side": "druidcraft:block/blue_berry_basket_side",
+    "top": "druidcraft:block/blue_berry_basket_top"
+  }
+}

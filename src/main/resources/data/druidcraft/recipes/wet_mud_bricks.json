@@ -1,0 +1,14 @@
+{
+    "type": "druidcraft:fluid_crafting",
+	"fluid_ingredient": { "fluid": "minecraft:water" },
+	"pattern": [
+        "##",
+		"##"
+    ],
+    "key": {
+        "#": {
+            "item": "minecraft:dirt"
+        }
+    },
+    "result": { "item": "druidcraft:wet_mud_bricks", "count": 3 }
+}

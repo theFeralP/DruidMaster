@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "druidcraft:moonstone_block"
+    }
+  ],
+  "result": {
+    "item": "druidcraft:moonstone",
+    "count": 9
+  }
+}

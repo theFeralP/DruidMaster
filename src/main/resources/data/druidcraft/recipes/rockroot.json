@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "druidcraft:rockroot_block"
+    }
+  ],
+  "result": {
+    "item": "druidcraft:rockroot",
+    "count": 9
+  }
+}

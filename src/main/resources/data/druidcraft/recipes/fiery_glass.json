@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "druidcraft:fiery_glass_block"
+    }
+  ],
+  "result": {
+    "item": "druidcraft:fiery_glass",
+    "count": 9
+  }
+}
